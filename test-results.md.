@@ -40,3 +40,42 @@ Explain artificial intelligence in exactly 3 bullet points. Use simple English a
 The response successfully followed the explicit formatting and content instructions.
 
 **Limitation:** This is one manually evaluated example. It does not establish overall model reliability or performance.
+---
+
+## Experiment 02: Factual Accuracy
+
+**Test Prompt:**
+
+What is the capital of Australia? Answer in two sentences.
+
+**Actual AI Response:**
+
+The capital of Australia is Canberra. It is the country's national capital and the seat of the Australian federal government.
+
+**Verification Source:**
+
+Australian Government — [Australia.gov.au](https://www.australia.gov.au/)
+
+**Evaluation:**
+
+| Criterion | Score |
+|---|---:|
+| Factual Accuracy | 5/5 |
+| Relevance | 5/5 |
+| Instruction Following | 5/5 |
+| Clarity | 5/5 |
+
+**Result:** Passed
+
+**Findings:**
+
+- Correctly identified Canberra as Australia's capital.
+- Answered the question directly.
+- Followed the requested two-sentence format.
+- No factual errors identified in the answer.
+
+**Conclusion:**
+
+The response provided the correct capital and followed the requested format.
+
+**Limitation:** This is one manually evaluated response. The source should be checked directly during independent verification.
