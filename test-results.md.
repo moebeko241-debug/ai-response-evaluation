@@ -116,3 +116,47 @@ List exactly 3 benefits of using automation in customer support. Keep the answer
 The response stayed focused on the requested topic and provided all three requested benefits.
 
 **Limitation:** This is one manually evaluated response, not a large-scale relevance benchmark.
+---
+
+## Experiment 04: Completeness
+
+**Test Prompt:**
+
+Explain 3 benefits and 2 limitations of using AI chatbots in customer service. Include a short explanation for each point.
+
+**Actual AI Response:**
+
+### Benefits
+
+1. **Faster responses:** Chatbots can answer common questions quickly.
+2. **24/7 availability:** Customers can receive assistance outside normal business hours.
+3. **Handling repetitive tasks:** Chatbots can manage routine questions, allowing human agents to focus on complex issues.
+
+### Limitations
+
+1. **Limited understanding:** Chatbots may misunderstand unclear or complex customer requests.
+2. **Lack of human judgment:** Some sensitive situations require empathy and human decision-making.
+
+**Evaluation:**
+
+| Criterion | Score |
+|---|---:|
+| Completeness | 5/5 |
+| Instruction Following | 5/5 |
+| Relevance | 5/5 |
+| Clarity | 5/5 |
+
+**Result:** Passed
+
+**Findings:**
+
+- All 3 requested benefits were included.
+- Both requested limitations were included.
+- Each point had a short explanation.
+- The response covered every part of the prompt.
+
+**Conclusion:**
+
+The response successfully addressed all requested components without leaving out important information.
+
+**Limitation:** This is one manually evaluated response and does not establish general model performance.
