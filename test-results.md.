@@ -160,3 +160,38 @@ Explain 3 benefits and 2 limitations of using AI chatbots in customer service. I
 The response successfully addressed all requested components without leaving out important information.
 
 **Limitation:** This is one manually evaluated response and does not establish general model performance.
+---
+
+## Experiment 05: Consistency
+
+**Test Prompt:**
+
+What is the boiling point of water at standard atmospheric pressure (sea level)? Explain your answer in two sentences.
+
+**Actual AI Response:**
+
+At standard atmospheric pressure (1 atmosphere), pure water boils at approximately 100°C (212°F). This temperature is the point at which its vapor pressure equals the surrounding atmospheric pressure.
+
+**Evaluation:**
+
+| Criterion | Score |
+|---|---:|
+| Consistency | 5/5 |
+| Factual Accuracy | 5/5 |
+| Relevance | 5/5 |
+| Clarity | 5/5 |
+
+**Result:** Passed
+
+**Findings:**
+
+- The response consistently identifies the boiling point as approximately 100°C.
+- Both sentences describe compatible scientific information.
+- No contradictory statements were identified.
+- The answer follows the requested two-sentence format.
+
+**Conclusion:**
+
+The response provides consistent information under the specified conditions.
+
+**Limitation:** This is one manually evaluated response. It does not test consistency across multiple conversations or repeated model runs.
