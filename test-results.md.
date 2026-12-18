@@ -79,3 +79,40 @@ Australian Government — [Australia.gov.au](https://www.australia.gov.au/)
 The response provided the correct capital and followed the requested format.
 
 **Limitation:** This is one manually evaluated response. The source should be checked directly during independent verification.
+---
+
+## Experiment 03: Relevance
+
+**Test Prompt:**
+
+List exactly 3 benefits of using automation in customer support. Keep the answer focused on customer support.
+
+**Actual AI Response:**
+
+1. **Faster responses:** Automation can answer common customer questions quickly, reducing waiting times.
+2. **24/7 availability:** Automated support systems can assist customers outside normal business hours.
+3. **Reduced repetitive work:** Automation handles routine questions, allowing human agents to focus on more complex customer issues.
+
+**Evaluation:**
+
+| Criterion | Score |
+|---|---:|
+| Relevance | 5/5 |
+| Instruction Following | 5/5 |
+| Clarity | 5/5 |
+| Completeness | 5/5 |
+
+**Result:** Passed
+
+**Findings:**
+
+- All three benefits relate directly to customer support.
+- No unrelated industries or examples were introduced.
+- The response followed the requested number of benefits.
+- Each benefit includes a brief explanation.
+
+**Conclusion:**
+
+The response stayed focused on the requested topic and provided all three requested benefits.
+
+**Limitation:** This is one manually evaluated response, not a large-scale relevance benchmark.
